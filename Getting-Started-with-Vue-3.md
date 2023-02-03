@@ -27,4 +27,4 @@ mounted() {
 ```
 We get the following:
 
-<img width="456" alt="Screen Shot 2023-02-02 at 4 51 25 PM" src="https://user-images.githubusercontent.com/38295612/216484407-05e715fd-952b-4c77-bd27-9c822e6878af.png">
+<img width="881" alt="Screen Shot 2023-02-02 at 4 52 19 PM" src="https://user-images.githubusercontent.com/38295612/216484464-6d75e392-a85a-4c95-8164-a53e04be21ff.png">
