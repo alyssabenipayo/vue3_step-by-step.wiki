@@ -36,3 +36,9 @@ We want to bind the attribute called Class to the result of this expression
         <button v-bind:class="buttonClasses">Click Me</button>
     </div>
 ```
+The short version:
+```
+    <div id="app">
+        <button :class="buttonClasses">Click Me</button>
+    </div>
+```
