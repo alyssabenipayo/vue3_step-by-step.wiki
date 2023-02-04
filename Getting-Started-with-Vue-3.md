@@ -62,3 +62,17 @@ The short version is to add a colon like so `:class`.
     </script>
 
 ```
+The same is true for event handling. Given we have a toggle:
+```
+    <div id="app">
+        <button :class="buttonClasses" v-on:click="toggle">Click Me</button>
+    </div>
+        
+```
+The short-cut for `v-on:click` is `@click="toggle"`.
+```
+    <div id="app">
+        <button :class="active ? 'text-red' : 'text-green'" @click="toggle">Click Me</button>
+    </div>
+        
+```
