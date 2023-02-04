@@ -30,7 +30,7 @@ We get the following:
 <img width="881" alt="Screen Shot 2023-02-02 at 4 52 19 PM" src="https://user-images.githubusercontent.com/38295612/216484464-6d75e392-a85a-4c95-8164-a53e04be21ff.png">
 
 # Attribute Binding and Event Handling
-We want to bind the attribute called Class to the result of this expression `buttonClasses: "text-green"`
+When we want to bind the attribute called Class to the result of this expression `buttonClasses: "text-green"`, we use `v-bind:class`.
 ```
     <div id="app">
         <button v-bind:class="buttonClasses">Click Me</button>
